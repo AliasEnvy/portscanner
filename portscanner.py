@@ -41,7 +41,7 @@ def scan_port(target, port):
     """Attempt to connect to a port"""
     try:
         sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-        sock.settimeout(0.3)
+        sock.settimeout(0.5)
         result = sock.connect_ex((target, port))
         sock.close()
         
@@ -76,7 +76,7 @@ def main():
     
     # Create threads
     threads = []
-    for _ in range(30):
+    for _ in range(20):
         t = Thread(target=worker, args=(target,))
         t.daemon = True
         t.start()

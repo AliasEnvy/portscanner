@@ -1,6 +1,6 @@
 # Port Scanner
 
-Lightweight network port scanner built to understand how scanning tools work.
+Simple network port scanner built to understand how scanning tools work.
 
 ## Overview
 
@@ -44,26 +44,3 @@ This project was created for learning purposes. Always ensure you have permissio
 ## License
 
 MIT License - feel free to use and modify
-
-## Example Output
-
-```
-==================================================
-Scanning Target: 192.168.1.1
-==================================================
-
-Open Ports Found:
-
-  Port    22  ->  SSH
-  Port    80  ->  HTTP
-  Port   443  ->  HTTPS
-
-Total: 3 open ports
-```
-
-## Future Improvements
-
-- Custom port range support
-- Output to file
-- Service version detection
-- Multiple target support
