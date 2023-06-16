@@ -76,7 +76,7 @@ def main():
     
     # Create threads
     threads = []
-    for _ in range(20):
+    for _ in range(30):
         t = Thread(target=worker, args=(target,))
         t.daemon = True
         t.start()
