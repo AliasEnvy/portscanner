@@ -1,6 +1,6 @@
 # Port Scanner
 
-Simple network port scanner built to understand how scanning tools work.
+Lightweight network port scanner built to understand how scanning tools work.
 
 ## Overview
 
