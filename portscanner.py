@@ -41,7 +41,7 @@ def scan_port(target, port):
     """Attempt to connect to a port"""
     try:
         sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-        sock.settimeout(0.5)
+        sock.settimeout(0.3)
         result = sock.connect_ex((target, port))
         sock.close()
         
