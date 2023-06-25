@@ -60,3 +60,10 @@ Open Ports Found:
 
 Total: 3 open ports
 ```
+
+## Future Improvements
+
+- Custom port range support
+- Output to file
+- Service version detection
+- Multiple target support
