@@ -20,6 +20,6 @@ if __name__ == "__main__":
     
     for port in ports:
         if scan(target, port):
-            print(f"Port {port}: OPEN")
+            print(f"[+] Port {port} open")
     
     print("\nDone")
