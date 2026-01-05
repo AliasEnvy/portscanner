@@ -23,8 +23,3 @@ Made this to understand how tools like nmap work
 
 Python 3.x
 
-
-## Notes
-
-Pretty basic right now but it works. Might add more features later
-
